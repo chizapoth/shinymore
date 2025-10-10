@@ -1,5 +1,7 @@
 # Load required libraries
 library(shiny)
+library(ggplot2)
+
 
 ADSL <- read.csv("data/adsl.csv")
 data <- ADSL[, c("USUBJID", "COUNTRY", "AGE", "SEX", "ARM", "BMRKR1", "BMRKR2")]
@@ -32,6 +34,7 @@ ui <- fluidPage(
 
     # Main panel for displaying outputs
     mainPanel(
+      # plotOutput("country_plot") #,
       tableOutput("data_table")
     )
   )
